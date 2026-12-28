@@ -21,7 +21,7 @@ This portfolio demonstration uses **synthetic data only**. Its 40 fictional pair
 
 ![Illustrative waveforms and anonymous score sheets](screens/review.png)
 
-Open [index.html](index.html) locally and choose **Review instrument → Two speakers**. Enter sample scores for A and B, select a favorite and reveal the methods. Shuffle to try another order. Playback is disabled because the waveforms are schematic. The page keeps your choices in memory and never adds them to the example dataset.
+[Open the interactive demo](https://andredelima90.github.io/ai-video-localization-benchmark/) and choose **Review instrument → Two speakers**. Enter sample scores for A and B, select a favorite and reveal the methods. Shuffle to try another order. Playback is disabled because the waveforms are schematic. The page keeps your choices in memory and never adds them to the example dataset.
 
 ## Scoring and interpretation
 
