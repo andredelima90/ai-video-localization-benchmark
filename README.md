@@ -1,9 +1,19 @@
-# Blind evaluation of AI dubbing
-https://andredelima90.github.io/ai-video-localization-benchmark/
+# Video ad localization with operator control
+[Open the interactive demo](https://andredelima90.github.io/ai-video-localization-benchmark/)
 
 **André de Lima · Applied AI engineering**
 
-I designed a blind review framework to separate four questions. Does the translation preserve meaning? Does the delivery sound natural? Does the voice fit the speaker? Does the mouth follow the right line?
+## The problem
+
+A localized ad has to land the same message within roughly the same running time. The translated line should sound natural, the right face should move in sync, and the cut, music and call to action should still work. In a blind review, viewers should be able to follow the ad without obvious dubbing artifacts drawing their attention.
+
+End-to-end dubbing can speed up a first pass. The production trade-off shows up when a specific line runs long, the wrong mouth moves or a brand term needs to stay intact. Operators may have limited ways to correct one stage, and rerendering the entire ad can add time and cost.
+
+## The December 2026 proposal
+
+I proposed a modular workflow that gives operators a checkpoint at each stage. They can approve the localized script, map speakers to faces, choose authorized voices, preserve the source timing and redo only the segment that fails review. [The proposed workflow and public model candidates on fal](workflow.md) show where these controls belong.
+
+I designed a blind review framework to check translation, delivery, voice fit and lip sync, with explicit preferences recorded separately. The workflow aims for better perceived quality and more predictable revisions. Those outcomes require testing with authorized footage.
 
 This portfolio demonstration uses **synthetic data only**. Its 40 fictional pairs illustrate five scene types across eight simulated language groups in a fourteen-language design. No human ratings, recordings or vendor rankings are included.
 
@@ -23,7 +33,7 @@ The report separates explicit preferences from paired scores. Filter by scene, i
 
 ![Functional diagram of a modular localization workflow](screens/pipeline.png)
 
-I mapped multimodal failures to checks at individual stages of a [proposed localization workflow](workflow.md). Selecting a node shows what to inspect and how data passes between stages.
+Selecting a node shows its inputs, output and quality check. For example, when the wrong mouth moves, the operator can check the speaker map before replacing the voice or rerendering the ad.
 
 ## Experiments to run
 
