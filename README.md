@@ -2,6 +2,10 @@
 
 [Open the interactive demo](https://andredelima90.github.io/ai-video-localization-benchmark/)
 
+- **Python pipeline** — Plan, approve and rerun individual localization segments. Test with `python -m unittest discover -s pipeline`.
+- **Evaluation CLI** — Validate blind-review submissions and report paired scores and rater agreement. Test with `node --test cli/evaluate.test.mjs`.
+- **Interactive demo** — Score anonymous A/B examples and reveal the methods. Test the scoring logic with `node --test study.test.js`.
+
 **André de Lima · Applied AI engineering**
 
 ## The problem
