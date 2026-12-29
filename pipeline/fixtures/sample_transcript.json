@@ -1,0 +1,39 @@
+{
+  "words": [
+    {
+      "start": 0.3,
+      "end": 0.62,
+      "speaker": "speaker-a",
+      "kind": "on_camera",
+      "text": "Meet"
+    },
+    {
+      "start": 0.66,
+      "end": 1.3,
+      "speaker": "speaker-a",
+      "kind": "on_camera",
+      "text": "LumaFold."
+    },
+    {
+      "start": 1.47,
+      "end": 3.88,
+      "speaker": "speaker-b",
+      "kind": "on_camera",
+      "text": "One fold clears the desk."
+    },
+    {
+      "start": 4.12,
+      "end": 7.84,
+      "speaker": "narrator",
+      "kind": "narration",
+      "text": "A stand that travels with you."
+    },
+    {
+      "start": 8.18,
+      "end": 11.2,
+      "speaker": "speaker-a",
+      "kind": "on_camera",
+      "text": "See how it fits."
+    }
+  ]
+}

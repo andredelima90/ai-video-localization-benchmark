@@ -3,3 +3,6 @@
 
 # Local-only browser driver
 /browser.test.cjs
+
+__pycache__/
+*.pyc

@@ -1,0 +1,22 @@
+{
+  "duration": 12,
+  "cuts": [
+    4,
+    8
+  ],
+  "timing": {
+    "characters_per_second": 15,
+    "max_duration_ratio": 1.2,
+    "snap_tolerance": 0.2
+  },
+  "speaker_faces": {
+    "speaker-a": "face-a",
+    "speaker-b": "face-b"
+  },
+  "glossary": [
+    {
+      "source": "LumaFold",
+      "target": "LumaFold"
+    }
+  ]
+}
