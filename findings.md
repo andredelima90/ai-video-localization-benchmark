@@ -17,7 +17,7 @@ The reviewer can mark lip sync inapplicable. Narration excludes it automatically
 
 ## Reproducing the example
 
-[study.js](study.js) constructs five scenes crossed with eight fictional language codes. Six remaining design slots contain no data. Integer scores follow a deterministic rule using the scene, group, method and criterion indices. A separate rule assigns a mock favorite. No source records are imported. The fixtures exercise the interface and do not model human behavior.
+[study.js](web/study.js) constructs five scenes crossed with eight fictional language codes. Six remaining design slots contain no data. Integer scores follow a deterministic rule using the scene, group, method and criterion indices. A separate rule assigns a mock favorite. No source records are imported. The fixtures exercise the interface and do not model human behavior.
 
 Average applicable criteria within a version, then average versions of the same method over the selected pairs. A narration score therefore has the same weight as a dialogue score in the overall mean. Lip sync alone uses 32 pairs. The displayed difference subtracts the end-to-end mean from the modular mean before rounding.
 

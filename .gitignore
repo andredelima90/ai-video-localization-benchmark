@@ -4,5 +4,9 @@
 # Local-only browser driver
 /browser.test.cjs
 
+# Generated examples and Python cache
+/manifest.json
+/localization-output/
+/evaluation-output/
 __pycache__/
 *.pyc

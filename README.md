@@ -4,7 +4,7 @@
 
 - **Python pipeline** — Plan, approve and rerun individual localization segments. Test with `python -m unittest discover -s pipeline`.
 - **Evaluation CLI** — Validate blind-review submissions and report paired scores and rater agreement. Test with `node --test cli/evaluate.test.mjs`.
-- **Interactive demo** — Score anonymous A/B examples and reveal the methods. Test the scoring logic with `node --test study.test.js`.
+- **Interactive demo** — Score anonymous A/B examples and reveal the methods. Test the scoring logic with `node --test web/study.test.js`.
 
 **André de Lima · Applied AI engineering**
 
@@ -24,15 +24,13 @@ This portfolio demonstration uses **synthetic data only**. Its 40 fictional pair
 
 ## Review instrument
 
-[Open the live review instrument](https://andredelima90.github.io/ai-video-localization-benchmark/#review) and choose **Two speakers**. You can also open [index.html](index.html) locally and select **Review instrument → Two speakers**.
+![Illustrative waveforms and anonymous score sheets](screens/review.jpg)
 
-![Illustrative waveforms and anonymous score sheets](screens/review.png)
-
-Enter sample scores for A and B, select a favorite and reveal the methods. Shuffle to try another order. Playback is disabled because the waveforms are schematic. The page keeps your choices in memory and never adds them to the example dataset.
+Open the [live review instrument](https://andredelima90.github.io/ai-video-localization-benchmark/#review) and choose **Two speakers**. The same controls are available in [index.html](index.html) locally. Enter sample scores for A and B, select a favorite and reveal the methods. Shuffle to try another order. Playback is disabled because the waveforms are schematic. The page keeps your choices in memory and never adds them to the example dataset.
 
 ## Scoring and interpretation
 
-![Synthetic scores by scene and criterion](screens/results.png)
+![Synthetic scores by scene and criterion](screens/results.jpg)
 
 The report separates explicit preferences from paired scores. Filter by scene, inspect each criterion and expand the language groups. [Scoring protocol](findings.md) explains the denominators and synthetic fixtures.
 
@@ -70,18 +68,20 @@ The report averages applicable criteria within each submission and groups paired
 
 ## Proposed architecture
 
-![Functional diagram of a modular localization workflow](screens/pipeline.png)
+![Functional diagram of a modular localization workflow](screens/pipeline.jpg)
 
 Selecting a node shows its inputs, output and quality check. For example, when the wrong mouth moves, the operator can check the speaker map before replacing the voice or rerendering the ad.
 
 ## Experiments to run
 
-![A proposed test plan for localization, voice matching and agent orchestration](screens/discussion.png)
+![A proposed test plan for localization, voice matching and agent orchestration](screens/discussion.jpg)
 
 A language-specific adaptation skill, speaker-to-face mapping and agent-managed retries address different failure modes. Each proposal includes a controlled comparison and an evaluation measure. No performance or cost improvement is claimed.
 
 ## Local demo and tests
 
-The browser demo and Node CLI require no installation or external dependencies.
+The static demo runs in a browser without dependencies or a server.
 
-Run `node --test` from the repository root to test both the interactive instrument logic and the CLI.
+The site starts at `index.html`. Browser code and scoring tests live in `web/`, the evaluation CLI and its sample submissions in `cli/`, and the segment workflow and its fixtures in `pipeline/`. The screenshots used here live in `screens/`.
+
+Run `node --test web/study.test.js cli/evaluate.test.mjs` from this directory to test the scoring instrument and CLI.
